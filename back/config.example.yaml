@@ -1,0 +1,10 @@
+server:
+    isProd: false
+    port: 8585
+    pg:
+        user: "db00_user"
+        password: "your@password"
+        host: "your_host"
+        port: 5432
+        database: "db00"
+        sllmode: "disable"
